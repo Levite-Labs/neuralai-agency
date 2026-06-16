@@ -1,0 +1,106 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+interface Client {
+  name: string;
+  domain: string;
+  role: string;
+  description: string;
+  highlight: string[];
+}
+
+const clients: Client[] = [
+  {
+    name: 'Xcellent1 Lawn Care',
+    domain: 'xcellent1lawncare.com',
+    role: 'Client',
+    description: 'AI-powered lawn care operations platform for independent owners. Dispatch, quoting, crew management, and customer follow-up agents.',
+    highlight: [
+      'Custom dispatch agent with AI-assisted quoting',
+      'Crew management portal',
+      'Customer CRM + follow-up automation',
+      'Production infra on client-owned infrastructure',
+    ],
+  },
+  {
+    name: 'Grandee\u2019s',
+    domain: 'grandees.net',
+    role: 'Client',
+    description: 'Food franchise technology platform. Portal management, pop-up operations, catering pipeline, and operations support.',
+    highlight: [
+      'Commissary kitchen portal and scheduling',
+      'Pop-up event management system',
+      'Catering order pipeline',
+      'Operations dashboard',
+    ],
+  },
+  {
+    name: 'CrystalzNPistolz',
+    domain: 'crystalznpistolz.com',
+    role: 'Client',
+    description: 'Cosmic jewelry e-commerce storefront. Social commerce integration, custom commission pipeline, brand-first aesthetic.',
+    highlight: [
+      'Instagram-first e-commerce storefront',
+      'Custom commission intake workflow',
+      'Secure payment processing via Stripe',
+      'Inventory and order management',
+    ],
+  },
+  {
+    name: 'Levite',
+    domain: 'levite.live',
+    role: 'In-House',
+    description: 'Sidereal astrology SaaS platform. Personalized transit signals powered by Indian nakshatra system + Swiss Ephemeris precision.',
+    highlight: [
+      'Full SaaS subscriber model',
+      'Real-time transit data engine',
+      'Alignment timing (Align27) method',
+      'Pro tier at $9.99/mo',
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Work — NEURALAI.AGENCY"
+  description="Client portfolio: Xcellent1 Lawn Care, Grandee\u2019s, CrystalzNPistolz, and Levite. Built and operated by Adriatic Neural Network LLC."
+>
+  <div class="max-w-4xl mx-auto px-6 py-20">
+    <p class="font-mono text-xs tracking-widest uppercase text-neural-violet-light mb-2">Portfolio</p>
+    <h1 class="text-4xl md:text-5xl font-sans font-bold text-white mb-4 tracking-tight">
+      Built and operated.
+    </h1>
+    <p class="text-neural-gray-400 text-lg leading-relaxed max-w-2xl mb-16">
+      Every project listed here was architected, built, and deployed by the Adriatic mesh.
+      Each client owns their code, infrastructure, and data.
+    </p>
+
+    <div class="space-y-12">
+      {clients.map((client) => (
+        <section class="border border-neural-gray-800 rounded-lg p-8">
+          <div class="flex items-start justify-between mb-4">
+            <div>
+              <h2 class="text-2xl font-sans font-semibold text-white mb-1">{client.name}</h2>
+              <p class="text-neural-gray-500 text-sm">{client.domain}</p>
+            </div>
+            <span class="font-mono text-xs tracking-widest uppercase text-neural-violet-light bg-neural-violet/10 px-3 py-1 rounded">
+              {client.role}
+            </span>
+          </div>
+
+          <p class="text-neural-gray-400 leading-relaxed mb-6">{client.description}</p>
+
+          <h3 class="font-mono text-xs tracking-widest uppercase text-neural-gray-500 mb-3">Delivered</h3>
+          <ul class="space-y-1.5">
+            {client.highlight.map((item) => (
+              <li class="flex items-start gap-2 text-neural-gray-400 text-sm">
+                <span class="text-neural-violet-light mt-0.5 shrink-0">&rarr;</span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

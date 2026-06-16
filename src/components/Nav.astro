@@ -1,0 +1,20 @@
+---
+const links = [
+  { href: '/services', label: 'Services' },
+  { href: '/work', label: 'Work' },
+  { href: 'mailto:hello@neuralai.agency', label: 'Contact' },
+];
+---
+
+<nav class="fixed top-0 w-full z-50 bg-neural-black/90 backdrop-blur border-b border-neural-gray-800">
+  <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="/" class="font-mono text-white font-bold tracking-widest text-sm uppercase">
+      NEURALAI<span class="text-neural-violet">.</span>
+    </a>
+    <div class="flex gap-8 text-sm text-neural-gray-400">
+      {links.map(({ href, label }) => (
+        <a href={href} class="hover:text-white transition-colors">{label}</a>
+      ))}
+    </div>
+  </div>
+</nav>
