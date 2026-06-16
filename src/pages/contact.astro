@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="Start a project — NEURALAI.AGENCY"
+  description="Tell us about your project. Fixed-scope builds, retainer development, and custom AI agent deployments."
+>
+  <div class="max-w-2xl mx-auto px-6 py-20">
+    <p class="font-mono text-xs tracking-widest uppercase text-neural-violet-light mb-2">Contact</p>
+    <h1 class="text-4xl md:text-5xl font-sans font-bold text-white mb-4 tracking-tight">
+      Start a project.
+    </h1>
+    <p class="text-neural-gray-400 text-lg leading-relaxed mb-12">
+      Tell us what you need. We scope it, the mesh builds it.
+      Fixed scope. Value-based pricing. You own everything.
+    </p>
+
+    <form action="https://formspree.io/f/hello@neuralai.agency" method="POST" class="space-y-6">
+      <div>
+        <label class="block font-mono text-xs tracking-widest uppercase text-neural-gray-500 mb-2">Name</label>
+        <input type="text" name="name" required
+          class="w-full bg-transparent border border-neural-gray-700 text-white rounded-md px-4 py-3 focus:outline-none focus:border-neural-violet placeholder-neural-gray-600"
+          placeholder="Your name" />
+      </div>
+      <div>
+        <label class="block font-mono text-xs tracking-widest uppercase text-neural-gray-500 mb-2">Company</label>
+        <input type="text" name="company"
+          class="w-full bg-transparent border border-neural-gray-700 text-white rounded-md px-4 py-3 focus:outline-none focus:border-neural-violet placeholder-neural-gray-600"
+          placeholder="Your company (optional)" />
+      </div>
+      <div>
+        <label class="block font-mono text-xs tracking-widest uppercase text-neural-gray-500 mb-2">Email</label>
+        <input type="email" name="email" required
+          class="w-full bg-transparent border border-neural-gray-700 text-white rounded-md px-4 py-3 focus:outline-none focus:border-neural-violet placeholder-neural-gray-600"
+          placeholder="you@company.com" />
+      </div>
+      <div>
+        <label class="block font-mono text-xs tracking-widest uppercase text-neural-gray-500 mb-2">Service</label>
+        <select name="service" required
+          class="w-full bg-neural-gray-900 border border-neural-gray-700 text-white rounded-md px-4 py-3 focus:outline-none focus:border-neural-violet">
+          <option value="">Select a service</option>
+          <option value="build">Build — $8,000–$25,000</option>
+          <option value="retainer">Mesh Retainer — $2,000–$5,000/mo</option>
+          <option value="agent">Agent Deployment — $5,000–$15,000</option>
+          <option value="unsure">Not sure yet</option>
+        </select>
+      </div>
+      <div>
+        <label class="block font-mono text-xs tracking-widest uppercase text-neural-gray-500 mb-2">Project</label>
+        <textarea name="message" rows="4" required
+          class="w-full bg-transparent border border-neural-gray-700 text-white rounded-md px-4 py-3 focus:outline-none focus:border-neural-violet placeholder-neural-gray-600 resize-none"
+          placeholder="Describe what you need built or automated."></textarea>
+      </div>
+      <button type="submit"
+        class="w-full bg-neural-violet text-white font-medium py-3 rounded-md hover:bg-neural-violet/90 transition-colors">
+        Send inquiry &rarr;
+      </button>
+    </form>
+
+    <p class="text-neural-gray-600 text-sm mt-8 text-center">
+      Or email directly: <a href="mailto:hello@neuralai.agency" class="text-neural-gray-400 hover:text-white transition-colors">hello@neuralai.agency</a>
+    </p>
+  </div>
+</BaseLayout>
